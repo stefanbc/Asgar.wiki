@@ -1,1 +1,1 @@
-[Theme preview](https://asgar.stefancosma.xyz)
+[Theme Demo](https://asgar.stefancosma.xyz)
